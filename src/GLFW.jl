@@ -1,3 +1,5 @@
+module GLFWOutdoors
+
 using Reexport
 @reexport using Outdoors
 using GLFW
@@ -314,3 +316,5 @@ function _init_GLFW()
 end
 
 _quit_glfw() = GLFW.Terminate()
+
+end # module
